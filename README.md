@@ -1,6 +1,6 @@
 # 👋 Hi there!
 
-I'm a **Data Science graduate (M2)** specializing in machine learning, deep learning, and data-driven systems.  
+I'm a **Data Science and intelligent systems graduate (M2)** specializing in machine learning, deep learning, and data-driven systems.  
 Passionate about AI, cloud, and optimization, I enjoy turning raw data into scalable, real-world solutions.  
 
 👨‍💻 Data Scientist & ML Engineer   
