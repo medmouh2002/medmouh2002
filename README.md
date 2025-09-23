@@ -56,7 +56,7 @@ Passionate about AI, cloud, and optimization, I enjoy turning raw data into scal
 
 ## 🛠️ Tech Stack
 
-**Languages:** Python, SQL, R (basic)  
+**Languages:** Python, SQL
 **ML/DL:** scikit-learn, TensorFlow, PyTorch, XGBoost  
 **Data Tools:** Power BI, Pandas, Matplotlib, Seaborn  
 **Cloud & Dev:** AWS (EC2, S3, Lambda), Docker, Git/GitHub  
