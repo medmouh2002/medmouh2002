@@ -38,7 +38,7 @@ Passionate about AI, cloud, and optimization, I enjoy turning raw data into scal
 
 ## 🧪 Research & Academic Projects
 
-- **Driver Drowsiness Detection 
+- **Driver Drowsiness Detection** 
   Built a YOLO monitoring system using transfer learning. Achieved excellent accuracy in detecting drowsy drivers.  
 
 - **Optimization Algorithms for TSP**  
