@@ -38,16 +38,16 @@ Passionate about AI, cloud, and optimization, I enjoy turning raw data into scal
 
 ## 🧪 Research & Academic Projects
 
-- **Driver Drowsiness Detection** 
+- **Driver Drowsiness Detection** :
   Built a YOLO monitoring system using transfer learning. Achieved excellent accuracy in detecting drowsy drivers.  
 
-- **Optimization Algorithms for TSP**  
+- **Optimization Algorithms for TSP** :
   Applied simulated annealing and genetic algorithms for solving NP-hard optimization problems.  
 
-- **Django's Smart Equipment And Documentation Management System**
+- **Django's Smart Equipment And Documentation Management System** :
   Used django framework and applied bootstrap  for a great dashboard.
   
-- **Object Detection and Analysis - License Plates of Algeria Dataset**
+- **Object Detection and Analysis - License Plates of Algeria Dataset** :
   Applied numerous data preprocessing techniques and detecting licence plates in algeria.
   
 
