@@ -1,4 +1,4 @@
-add contribution stats and some other cool stuff to make the readme appealing and pro # 👋 Hi there!
+👋 Hi there!
 
 I'm a **Data Science and Intelligent Systems graduate (M2)** specializing in machine learning, deep learning, and data-driven systems.  
 Passionate about AI, cloud, and optimization, I enjoy turning raw data into scalable, real-world solutions.  
