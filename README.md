@@ -42,6 +42,9 @@ Passionate about AI, cloud, and optimization, I enjoy turning raw data into scal
 
 ![Abdelmouheimene's GitHub stats](https://github-readme-stats.vercel.app/api?username=medmouh2002&show_icons=true&theme=radical)  
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=medmouh2002&layout=compact&theme=radical)  
+![Contribution Graph](https://github-readme-activity-graph.cyclic.app/graph?username=medmouh2002&theme=react-dark)  
+![Streak Stats](https://github-readme-streak-stats.herokuapp.com/?user=medmouh2002&theme=radical)  
+![Top Contributed Repo](https://github-readme-stats.vercel.app/api/pin/?username=medmouh2002&repo=Driver-Monitoring-System&theme=radical)
 
 ---
 
