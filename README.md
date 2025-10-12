@@ -31,7 +31,7 @@ Passionate about AI, cloud, and optimization, I enjoy turning raw data into scal
 
 📫 How to reach me:  
 - GitHub: [github.com/medmouh2002](https://github.com/medmouh2002)
-- Linkedin: [https://www.linkedin.com/in/abdelmouheimene-medjani).
+- Linkedin: https://www.linkedin.com/in/abdelmouheimene-medjani
 
 ⚡ Fun fact: I enjoy gaming (Warzone 🎮) and experimenting with optimization tricks in both code and real life.  
 
